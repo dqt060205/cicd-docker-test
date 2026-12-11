@@ -34,8 +34,9 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: lamdb/it4409-sample:staging
+          tags: dqt0602/it4409-sample:staging
 
+  #Add comments        
   deploy:
     name: Deploy to Server
     runs-on: ubuntu-latest
